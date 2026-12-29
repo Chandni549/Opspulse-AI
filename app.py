@@ -1,3 +1,4 @@
+import os
 import json
 from datetime import datetime
 from html import escape
@@ -5,7 +6,7 @@ from html import escape
 import requests
 import streamlit as st
 
-API_URL = "http://127.0.0.1:8000"
+API_URL = os.getenv("API_URL", "http://127.0.0.1:8000")
 
 st.set_page_config(page_title="OpsPulse AI | Incident Command", page_icon="⚡", layout="wide")
 
