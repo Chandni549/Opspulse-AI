@@ -72,7 +72,7 @@ OpsPulse-AI/
 
 **1. Clone the repository**
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/Chandni549/Opspulse-AI.git
 cd OpsPulse-AI
 ```
 
