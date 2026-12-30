@@ -4,6 +4,10 @@ OpsPulse AI is an AI-powered incident and customer support ticket triage system 
 
 It combines Machine Learning, RAG, LangGraph, MCP-style tools, and Gemini AI to make support workflows faster and more efficient while keeping human approval in the loop for high-risk refund and replacement decisions.
 
+**Live Demo:** [https://opspulse-ai-rbca.onrender.com/]
+
+> Note: Hosted on Render free tier, so the first load may take 30-50 seconds to wake up.
+
 ## 🚀 Key Features
 
 - **Smart Ticket Classification:** Automatically classifies support tickets into P1, P2, and P3 priorities using Machine Learning.
