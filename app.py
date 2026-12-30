@@ -118,7 +118,7 @@ def open_run(item):
 
 def check_api_health():
     try:
-        return requests.get(f"{API_URL}/health", timeout=2).status_code == 200
+        return requests.get(f"{API_URL}/health", timeout=30).status_code == 200
     except requests.RequestException:
         return False
 
@@ -186,8 +186,7 @@ st.markdown(
 )
 
 if not api_online:
-    st.error("The backend is offline. Start it with `uvicorn api:app --reload`, then refresh.")
-
+    st.warning("Backend is waking up (the free tier sleeps when idle). Wait about a minute, then refresh.")
 ticket = st.text_area(
     "Customer or incident ticket",
     key="ticket_input",
